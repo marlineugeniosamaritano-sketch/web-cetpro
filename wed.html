@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>CETPRO Público Huaral</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f7fa;
+}
+
+/* BARRA SUPERIOR */
+.topbar {
+    background: #003366;
+    color: white;
+    padding: 8px 20px;
+    font-size: 14px;
+    text-align: right;
+}
+
+/* HEADER */
+header {
+    background: white;
+    padding: 15px 20px;
+    border-bottom: 3px solid #003366;
+}
+
+header h1 {
+    color: #003366;
+    margin: 0;
+}
+
+/* MENU */
+nav {
+    background: #0055a5;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+}
+
+nav ul li {
+    padding: 15px;
+    color: white;
+    cursor: pointer;
+}
+
+nav ul li:hover {
+    background: #003366;
+}
+
+/* PORTADA */
+.banner {
+    background: url('https://images.unsplash.com/photo-1588072432836-e10032774350') no-repeat center/cover;
+    height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+.banner h2 {
+    background: rgba(0,0,0,0.5);
+    padding: 15px;
+}
+
+/* CONTENIDO */
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+}
+
+/* SECCIONES */
+.section {
+    background: white;
+    margin: 20px 0;
+    padding: 20px;
+    border-left: 5px solid #0055a5;
+}
+
+h2 {
+    color: #003366;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #f1f5f9;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #0055a5;
+}
+
+/* PRECIOS */
+.precio220 {
+    color: green;
+    font-weight: bold;
+}
+
+.precio270 {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* BOTÓN GENERAL */
+button {
+    background: #0055a5;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #003366;
+}
+
+/* INFO */
+#info {
+    display: none;
+    margin-top: 15px;
+    background: #eef5ff;
+    padding: 15px;
+}
+
+/* CONTACTO */
+.contacto a {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: white;
+    background: #1877f2;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+.contacto a:hover {
+    background: #0d5dc1;
+}
+
+/* WHATSAPP BOTÓN */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.whatsapp-float a {
+    background: #25D366;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.whatsapp-float a:hover {
+    background: #1ebe5d;
+}
+
+/* FOOTER */
+footer {
+    background: #003366;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+</style>
+
+<script>
+function mostrarInfo() {
+    var x = document.getElementById("info");
+    if (x.style.display === "none") {
+        x.style.display = "block";
+    } else {
+        x.style.display = "none";
+    }
+}
+</script>
+
+</head>
+<body>
+
+<div class="topbar">
+    CETPRO Público Huaral | Educación Técnica | 📍 Urb. Antonio Gaña - Calle 2 s/n
+</div>
+
+<header>
+    <h1>CETPRO Público Huaral</h1>
+</header>
+
+<nav>
+    <ul>
+        <li>Inicio</li>
+        <li>Nosotros</li>
+        <li>Especialidades</li>
+        <li>Inscripción</li>
+        <li>Contacto</li>
+    </ul>
+</nav>
+
+<div class="banner">
+    <h2>Formación Técnica para el Desarrollo</h2>
+</div>
+
+<div class="container">
+
+    <div class="section">
+        <h2>Misión</h2>
+        <p>
+            Brindar formación técnica productiva de calidad, formando estudiantes 
+            con capacidades laborales y valores para su desarrollo profesional.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Visión</h2>
+        <p>
+            Ser una institución líder en educación técnica en Huaral, reconocida 
+            por su excelencia y compromiso con la sociedad.
+        </p>
+    </div>
+
+    <div class="section">
+        <h2>Especialidades</h2>
+        <div class="grid">
+            <div class="card">Electricidad <br><span class="precio220">S/220</span></div>
+            <div class="card">Albañilería <br><span class="precio220">S/220</span></div>
+            <div class="card">Corte y Ensamblaje <br><span class="precio220">S/220</span></div>
+            <div class="card">Asistencia de Cocina <br><span class="precio220">S/220</span></div>
+            <div class="card">Panadería y Pastelería <br><span class="precio220">S/220</span></div>
+            <div class="card">Estructuras Metálicas <br><span class="precio220">S/220</span></div>
+            <div class="card">Confección Textil <br><span class="precio220">S/220</span></div>
+            <div class="card">Estilismo <br><span class="precio220">S/220</span></div>
+            <div class="card">Mecánica Automotriz <br><span class="precio220">S/220</span></div>
+            <div class="card">Peluquería y Barbería <br><span class="precio220">S/220</span></div>
+            <div class="card">Plataforma de Computación <br><span class="precio270">S/270</span></div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Inscripción</h2>
+        <button onclick="mostrarInfo()">Ver información</button>
+
+        <div id="info">
+            📌 Copia de DNI<br>
+            📌 Certificado de estudios<br>
+            📌 Foto tamaño carnet<br><br>
+
+            📞 Teléfono: 983727998<br>
+            🕐 Horario: Lunes a Viernes (8:00 am - 5:00 pm)
+        </div>
+    </div>
+
+    <div class="section contacto">
+        <h2>Contacto</h2>
+
+        <p>📞 Teléfono: 983727998</p>
+        <p>📍 Dirección: Urb. Antonio Gaña - Calle 2 s/n (Espalda de Salud Huaral)</p>
+
+        <a href="https://www.facebook.com/cetpro.huaral.3/" target="_blank">
+            Visitar Facebook del CETPRO
+        </a>
+    </div>
+
+</div>
+
+<!-- BOTÓN WHATSAPP -->
+<div class="whatsapp-float">
+    <a href="https://wa.me/51983727998?text=Hola,%20quiero%20información%20sobre%20las%20inscripciones" target="_blank">
+        💬 Escríbenos por WhatsApp
+    </a>
+</div>
+
+<footer>
+    © 2026 CETPRO Público Huaral
+</footer>
+
+</body>
+</html>
